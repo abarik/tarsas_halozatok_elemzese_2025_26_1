@@ -1,0 +1,1 @@
+# tarsas_halozatok_elemzese_2025_26_1
